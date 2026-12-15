@@ -1211,7 +1211,25 @@ const WORD_DATA = {
         { "uk": "листівка", "en": "card" },
         { "uk": "ялинка", "en": "Christmas tree" },
         { "uk": "феєрверк", "en": "fireworks" },
-        { "uk": "гірлянда", "en": "garland" }
+        { "uk": "гірлянда", "en": "garland" },
+        { "uk": "Святвечір", "en": "Christmas Eve" },
+        { "uk": "святковий сезон", "en": "holiday season" },
+        { "uk": "прикрашати ялинку", "en": "to decorate the Christmas tree" },
+        { "uk": "різдвяні гірлянди", "en": "Christmas lights" },
+        { "uk": "різдвяний ярмарок", "en": "a Christmas market" },
+        { "uk": "пакувати подарунки", "en": "to wrap presents" },
+        { "uk": "обмінюватися подарунками", "en": "to exchange gifts" },
+        { "uk": "надсилати різдвяні листівки", "en": "to send Christmas cards" },
+        { "uk": "співати колядки", "en": "to sing Christmas carols" },
+        { "uk": "святкова вечеря", "en": "a festive dinner" },
+        { "uk": "зібрати всю родину", "en": "to gather the whole family" },
+        { "uk": "повісити різдвяну шкарпетку", "en": "to hang up a stocking" },
+        { "uk": "затишна атмосфера", "en": "a cozy atmosphere" },
+        { "uk": "побажати веселого Різдва", "en": "to wish someone Merry Christmas" },
+        { "uk": "поставити новорічну ціль", "en": "to make a New Year's resolution" },
+        { "uk": "відлічувати час до півночі", "en": "to count down to midnight" },
+        { "uk": "підняти тост", "en": "to raise a toast" },
+        { "uk": "зустрічати Новий рік", "en": "to ring in the New Year" }
       ]
     },
     "family": {
