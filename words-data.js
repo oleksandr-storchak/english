@@ -80,7 +80,10 @@ const WORD_DATA = {
     "77": "price",
     "78": "formal-written",
     "79": "strong-adjectives",
-    "80": "antonyms"
+    "80": "antonyms",
+    "81": "power-outage",
+    "82": "confusing-verbs",
+    "83": "casual"
   },
   "categories": {
     "bathroom": {
@@ -172,7 +175,11 @@ const WORD_DATA = {
         { "uk": "приходити", "en": "come" },
         { "uk": "використовувати", "en": "use" },
         { "uk": "розповідати", "en": "tell" },
-        { "uk": "працювати", "en": "work" }
+        { "uk": "працювати", "en": "work" },
+        { "uk": "вирішувати", "en": "decide" },
+        { "uk": "кидати", "en": "quit" },
+        { "uk": "виправити", "en": "fix" },
+        { "uk": "витрачати даремно", "en": "waste" }
       ]
     },
     "verbs-b1": {
@@ -302,7 +309,8 @@ const WORD_DATA = {
         { "uk": "дуже задоволений", "en": "delighted" },
         { "uk": "наляканий до жаху", "en": "terrified" },
         { "uk": "задоволений, умиротворений", "en": "content" },
-        { "uk": "ображений", "en": "resentful" }
+        { "uk": "ображений", "en": "resentful" },
+        { "uk": "схвильований", "en": "excited" }
       ]
     },
     "pronouns": {
@@ -316,7 +324,17 @@ const WORD_DATA = {
         { "uk": "мені/мене", "en": "me" },
         { "uk": "мій/моя/моє", "en": "my" },
         { "uk": "його", "en": "his" },
-        { "uk": "це/цей", "en": "this" }
+        { "uk": "це/цей", "en": "this" },
+        { "uk": "хтось", "en": "someone" },
+        { "uk": "щось", "en": "something" },
+        { "uk": "десь", "en": "somewhere" },
+        { "uk": "хто-небудь", "en": "anyone" },
+        { "uk": "що-небудь", "en": "anything" },
+        { "uk": "будь-де", "en": "anywhere" },
+        { "uk": "усі", "en": "everyone" },
+        { "uk": "усе", "en": "everything" },
+        { "uk": "нічого", "en": "nothing" },
+        { "uk": "ніхто", "en": "nobody" }
       ]
     },
     "health": {
@@ -393,7 +411,21 @@ const WORD_DATA = {
         { "uk": "сметана", "en": "sour cream" },
         { "uk": "желе", "en": "jelly" },
         { "uk": "горіхи", "en": "nuts" },
-        { "uk": "ковбаса", "en": "sausage" }
+        { "uk": "ковбаса", "en": "sausage" },
+        { "uk": "смачний", "en": "delicious" },
+        { "uk": "смачний", "en": "tasty" },
+        { "uk": "солодкий", "en": "sweet" },
+        { "uk": "солоний", "en": "salty" },
+        { "uk": "гострий", "en": "spicy" },
+        { "uk": "кислий", "en": "sour" },
+        { "uk": "гіркий", "en": "bitter" },
+        { "uk": "свіжий", "en": "fresh" },
+        { "uk": "хрусткий", "en": "crispy" },
+        { "uk": "соковитий", "en": "juicy" },
+        { "uk": "корисний, здоровий", "en": "healthy" },
+        { "uk": "некорисний, нездоровий", "en": "unhealthy" },
+        { "uk": "кремовий", "en": "creamy" },
+        { "uk": "жирний", "en": "greasy" }
       ]
     },
     "coffee": {
@@ -418,7 +450,14 @@ const WORD_DATA = {
         { "uk": "гіркий", "en": "bitter" },
         { "uk": "солодкий", "en": "sweet" },
         { "uk": "щойно заварений", "en": "freshly brewed" },
-        { "uk": "перерва на каву", "en": "coffee break" }
+        { "uk": "перерва на каву", "en": "coffee break" },
+        { "uk": "заварити чашку кави", "en": "brew a cup of coffee" },
+        { "uk": "випити кави", "en": "grab a coffee" },
+        { "uk": "додати трохи молока", "en": "add a splash of milk" },
+        { "uk": "отримати заряд кофеїну", "en": "have a caffeine boost" },
+        { "uk": "замовити каву з собою", "en": "order a coffee to go" },
+        { "uk": "зменшити споживання кофеїну", "en": "cut down on caffeine" },
+        { "uk": "випити міцну каву", "en": "have a strong coffee" }
       ]
     },
     "fairy-tales": {
@@ -839,7 +878,12 @@ const WORD_DATA = {
         { "uk": "чудовий", "en": "wonderful" },
         { "uk": "теплий", "en": "warm" },
         { "uk": "безпечний", "en": "safe" },
-        { "uk": "веселий", "en": "fun" }
+        { "uk": "веселий", "en": "fun" },
+        { "uk": "добре / мило", "en": "nice" },
+        { "uk": "дивний", "en": "weird" },
+        { "uk": "ніяковий", "en": "awkward" },
+        { "uk": "дратівливий", "en": "annoying" },
+        { "uk": "нудний", "en": "boring" }
       ]
     },
     "questions": {
@@ -901,7 +945,28 @@ const WORD_DATA = {
         { "uk": "дуже холодний, морозний", "en": "freezing" },
         { "uk": "похмурий", "en": "gloomy" },
         { "uk": "поривчастий (про вітер)", "en": "blustery" },
-        { "uk": "суцільно хмарний", "en": "overcast" }
+        { "uk": "похмурий, суцільно хмарний", "en": "overcast" },
+        { "uk": "ожеледиця", "en": "black ice" },
+        { "uk": "слизькі дороги", "en": "slippery roads" },
+        { "uk": "зледенілий тротуар", "en": "icy pavement" },
+        { "uk": "послизнутися на льоду", "en": "to slip on the ice" },
+        { "uk": "відчуття холоду через вітер", "en": "a wind chill" },
+        { "uk": "сильний снігопад", "en": "heavy snowfall" },
+        { "uk": "хуртовина", "en": "a snowstorm" },
+        { "uk": "кучугура", "en": "a snowdrift" },
+        { "uk": "бурулька", "en": "an icicle" },
+        { "uk": "зчищати лід зі скла", "en": "to scrape the windshield" },
+        { "uk": "посипати дорогу сіллю", "en": "to spread salt on the road" },
+        { "uk": "снігоприбиральна машина", "en": "a snowplow" },
+        { "uk": "застрягти в снігу", "en": "to get stuck in the snow" },
+        { "uk": "їхати обережно", "en": "to drive carefully" },
+        { "uk": "мінусова температура", "en": "freezing temperatures" },
+        { "uk": "бути заметеним снігом", "en": "to be snowed in" },
+        { "uk": "прохолодний, холоднуватий", "en": "chilly" },
+        { "uk": "мряка, дрібний дощ", "en": "drizzle" },
+        { "uk": "туманний, імлистий", "en": "misty" },
+        { "uk": "затишний", "en": "cozy" },
+        { "uk": "свіжий, прохолодний (про повітря)", "en": "crisp" }
       ]
     },
     "position": {
@@ -916,7 +981,7 @@ const WORD_DATA = {
         { "uk": "під", "en": "under" },
         { "uk": "над", "en": "above" },
         { "uk": "за", "en": "behind" },
-        { "uk": "перед", "en": "in front" },
+        { "uk": "перед", "en": "in front of" },
         { "uk": "між", "en": "between" },
         { "uk": "поруч", "en": "next to" },
         { "uk": "ліворуч", "en": "left" },
@@ -981,7 +1046,7 @@ const WORD_DATA = {
         { "uk": "за межами", "en": "beyond" },
         { "uk": "під (нижче)", "en": "beneath" },
         { "uk": "серед", "en": "among" },
-        { "uk": "в межах", "en": "within" },
+        { "uk": "в межах; упродовж, за", "en": "within" },
         { "uk": "поза, за межами", "en": "outside" },
         { "uk": "всередині", "en": "inside" },
         { "uk": "навпроти", "en": "opposite" },
@@ -997,13 +1062,20 @@ const WORD_DATA = {
         { "uk": "виключаючи", "en": "excluding" },
         { "uk": "через, поперек", "en": "across" },
         { "uk": "вздовж", "en": "along" },
-        { "uk": "навколо", "en": "around" },
+        { "uk": "навколо; близько, приблизно", "en": "around" },
         { "uk": "нижче, під", "en": "below" },
         { "uk": "поруч із", "en": "beside" },
         { "uk": "протягом, під час", "en": "during" },
         { "uk": "через, крізь", "en": "through" },
         { "uk": "на, після", "en": "upon" },
-        { "uk": "без", "en": "without" }
+        { "uk": "без", "en": "without" },
+        { "uk": "перед, до", "en": "before" },
+        { "uk": "після", "en": "after" },
+        { "uk": "протягом (скільки)", "en": "for" },
+        { "uk": "з (моменту)", "en": "since" },
+        { "uk": "до (моменту)", "en": "until" },
+        { "uk": "не пізніше ніж", "en": "by" },
+        { "uk": "від ... до", "en": "from ... to" }
       ]
     },
     "nature": {
@@ -1092,7 +1164,15 @@ const WORD_DATA = {
         { "uk": "безумовно, звичайно", "en": "certainly" },
         { "uk": "навмисно, свідомо", "en": "deliberately" },
         { "uk": "спочатку, спершу", "en": "initially" },
-        { "uk": "обов'язково", "en": "necessarily" }
+        { "uk": "обов'язково", "en": "necessarily" },
+        { "uk": "по суті", "en": "basically" },
+        { "uk": "буквально", "en": "literally" },
+        { "uk": "можливо", "en": "maybe" },
+        { "uk": "реально / дуже", "en": "really" },
+        { "uk": "повністю", "en": "totally" },
+        { "uk": "повністю", "en": "entirely" },
+        { "uk": "лише, просто", "en": "merely" },
+        { "uk": "трохи, незначно", "en": "slightly" }
       ]
     },
     "frequency-adverbs": {
@@ -1106,6 +1186,7 @@ const WORD_DATA = {
         { "uk": "час від часу", "en": "occasionally" },
         { "uk": "рідко", "en": "rarely" },
         { "uk": "зрідка", "en": "seldom" },
+        { "uk": "майже ніколи", "en": "hardly ever" },
         { "uk": "ніколи", "en": "never" }
       ]
     },
@@ -1296,6 +1377,10 @@ const WORD_DATA = {
     "conjunctions": {
       "title": "Сполучники — Conjunctions",
       "words": [
+        { "uk": "і, та", "en": "and" },
+        { "uk": "але", "en": "but" },
+        { "uk": "або", "en": "or" },
+        { "uk": "проте", "en": "however" },
         { "uk": "тому що", "en": "because" },
         { "uk": "тому, отже", "en": "so" },
         { "uk": "якщо", "en": "if" },
@@ -1304,7 +1389,7 @@ const WORD_DATA = {
         { "uk": "перед тим як", "en": "before" },
         { "uk": "після того як", "en": "after" },
         { "uk": "хоча", "en": "although" },
-        { "uk": "оскільки", "en": "since" },
+        { "uk": "оскільки; відтоді", "en": "since" },
         { "uk": "якщо не", "en": "unless" },
         { "uk": "доки не", "en": "until" },
         { "uk": "оскільки, коли", "en": "as" },
@@ -1381,7 +1466,14 @@ const WORD_DATA = {
         { "uk": "іти по п'ятах", "en": "hot on the heels of" },
         { "uk": "бути на смузі удачі", "en": "have a hot hand" },
         { "uk": "пристрасний / бурхливий", "en": "hot and heavy" },
-        { "uk": "куй залізо, поки гаряче", "en": "strike while the iron is hot" }
+        { "uk": "куй залізо, поки гаряче", "en": "strike while the iron is hot" },
+        { "uk": "підготуватися до дня", "en": "get ready for the day" },
+        { "uk": "зробити кілька справ", "en": "run some errands" },
+        { "uk": "надолужити домашні справи", "en": "catch up on household chores" },
+        { "uk": "дотримуватися розпорядку", "en": "stick to a routine" },
+        { "uk": "приділити трохи часу собі", "en": "take some time for myself" },
+        { "uk": "зробити заплановані справи", "en": "get things done" },
+        { "uk": "розслабитися після довгого дня", "en": "wind down after a long day" }
       ]
     },
     "state": {
@@ -1541,7 +1633,7 @@ const WORD_DATA = {
         { "uk": "випадково зустріти", "en": "run into" },
         { "uk": "випадково натрапити", "en": "come across" },
         { "uk": "відмовити, відхилити", "en": "turn down" },
-        { "uk": "вийти (про результат), знайти рішення", "en": "work out" },
+        { "uk": "займатися спортом; вийти (про результат), знайти рішення", "en": "work out" },
         { "uk": "порушити тему", "en": "bring up" },
         { "uk": "налаштувати, заснувати", "en": "set up" },
         { "uk": "перебрати контроль", "en": "take over" },
@@ -1551,7 +1643,25 @@ const WORD_DATA = {
         { "uk": "скорочувати (споживання)", "en": "cut down on" },
         { "uk": "вказати, звернути увагу", "en": "point out" },
         { "uk": "з нетерпінням чекати", "en": "look forward to" },
-        { "uk": "мати справу з, вирішувати", "en": "deal with" }
+        { "uk": "мати справу з, вирішувати", "en": "deal with" },
+        { "uk": "поспати довше", "en": "sleep in" },
+        { "uk": "освіжитися", "en": "freshen up" },
+        { "uk": "мити посуд", "en": "wash up" },
+        { "uk": "прибирати", "en": "tidy up" },
+        { "uk": "виходити з дому", "en": "head out" },
+        { "uk": "підвозити", "en": "drop off" },
+        { "uk": "повертатися", "en": "get back" },
+        { "uk": "їсти поза домом", "en": "eat out" },
+        { "uk": "проводити час", "en": "hang out" },
+        { "uk": "розслаблятися", "en": "wind down" },
+        { "uk": "не лягати спати допізна", "en": "stay up" },
+        { "uk": "задрімати", "en": "doze off" },
+        { "uk": "виконувати, здійснювати", "en": "carry out" },
+        { "uk": "терпіти, миритися з", "en": "put up with" },
+        { "uk": "виключити можливість", "en": "rule out" },
+        { "uk": "спричинити, викликати", "en": "bring about" },
+        { "uk": "розслідувати, детально вивчити", "en": "look into" },
+        { "uk": "відповідати очікуванням", "en": "live up to" }
       ]
     },
     "fruits": {
@@ -1968,6 +2078,93 @@ const WORD_DATA = {
         { "uk": "так — ні", "en": "yes — no" },
         { "uk": "розумний — дурний", "en": "smart — foolish" },
         { "uk": "гучний — тихий", "en": "loud — quiet" }
+      ]
+    },
+    "power-outage": {
+      "title": "Відключення світла — Power Outage",
+      "words": [
+        { "uk": "відключення світла", "en": "power outage" },
+        { "uk": "масове відключення", "en": "blackout" },
+        { "uk": "відключення (брит.)", "en": "power cut" },
+        { "uk": "графік відключень", "en": "outage schedule" },
+        { "uk": "генератор", "en": "generator" },
+        { "uk": "павербанк", "en": "power bank" },
+        { "uk": "ліхтарик", "en": "flashlight" },
+        { "uk": "свічка", "en": "candle" },
+        { "uk": "заряджати", "en": "to charge" },
+        { "uk": "розрядитися", "en": "to run out of battery" },
+        { "uk": "залишитися без світла", "en": "to lose power" },
+        { "uk": "світло з'явилося", "en": "the power is back on" }
+      ]
+    },
+    "confusing-verbs": {
+      "title": "Дієслова, які плутають — Confusing Verbs",
+      "words": [
+        { "uk": "позичити комусь", "en": "lend" },
+        { "uk": "позичити в когось", "en": "borrow" },
+        { "uk": "сказати (що)", "en": "say" },
+        { "uk": "сказати (кому)", "en": "tell" },
+        { "uk": "створити щось нове", "en": "make" },
+        { "uk": "виконати дію, завдання", "en": "do" },
+        { "uk": "принести сюди", "en": "bring" },
+        { "uk": "віднести туди", "en": "take" },
+        { "uk": "лежати", "en": "lie" },
+        { "uk": "класти", "en": "lay" },
+        { "uk": "підніматися самому", "en": "rise" },
+        { "uk": "піднімати щось", "en": "raise" },
+        { "uk": "чути (мимоволі)", "en": "hear" },
+        { "uk": "слухати уважно", "en": "listen" },
+        { "uk": "вчитися", "en": "learn" },
+        { "uk": "вчити когось", "en": "teach" },
+        { "uk": "вигравати (гру, приз)", "en": "win" },
+        { "uk": "перемогти (суперника)", "en": "beat" },
+        { "uk": "пам'ятати", "en": "remember" },
+        { "uk": "нагадати", "en": "remind" }
+      ]
+    },
+    "casual": {
+      "title": "Розмовна англійська — Casual English",
+      "words": [
+        { "uk": "думаю", "en": "guess" },
+        { "uk": "припускаю", "en": "suppose" },
+        { "uk": "здається", "en": "seems" },
+        { "uk": "залежить", "en": "depends" },
+        { "uk": "речі; всяке", "en": "stuff" },
+        { "uk": "річ / справа", "en": "thing" },
+        { "uk": "безлад", "en": "mess" },
+        { "uk": "мотлох", "en": "junk" },
+        { "uk": "типу / трохи", "en": "kinda" },
+        { "uk": "ніби", "en": "sort of" },
+        { "uk": "доволі", "en": "pretty" },
+        { "uk": "супер / дуже", "en": "super" },
+        { "uk": "так / дуже", "en": "so" },
+        { "uk": "сильно (way better)", "en": "way" },
+        { "uk": "класно / ок", "en": "cool" },
+        { "uk": "чудово, круто", "en": "awesome" },
+        { "uk": "божевільний, шалений", "en": "crazy" },
+        { "uk": "тусуватися", "en": "hang out" },
+        { "uk": "розслаблятися", "en": "chill" },
+        { "uk": "справлятися", "en": "deal" },
+        { "uk": "розрулювати", "en": "handle" },
+        { "uk": "розуміти", "en": "figure" },
+        { "uk": "накосячити", "en": "mess up" },
+        { "uk": "та байдуже", "en": "whatever" },
+        { "uk": "гаразд", "en": "anyway" },
+        { "uk": "зрозумів", "en": "get it" },
+        { "uk": "як є", "en": "it is what it is" },
+        { "uk": "справді", "en": "for real" },
+        { "uk": "та ну / ну ж бо", "en": "come on" },
+        { "uk": "чувак", "en": "dude" },
+        { "uk": "друг", "en": "mate" },
+        { "uk": "приятель", "en": "buddy" },
+        { "uk": "не / ні", "en": "nah" },
+        { "uk": "ага", "en": "yep" },
+        { "uk": "не / ні", "en": "nope" },
+        { "uk": "блін", "en": "dang" },
+        { "uk": "трохи / потайки", "en": "lowkey" },
+        { "uk": "дуже / явно", "en": "highkey" },
+        { "uk": "ігнорити", "en": "ghost" },
+        { "uk": "підозрілий", "en": "sus" }
       ]
     }
   }

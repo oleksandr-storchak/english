@@ -33,6 +33,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://oleksandr-storchak.github.io/english/#confusing-verbs</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://oleksandr-storchak.github.io/english/#home</loc>
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -55,6 +61,12 @@
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oleksandr-storchak.github.io/english/#casual</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oleksandr-storchak.github.io/english/#emotions</loc>
@@ -247,6 +259,12 @@
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oleksandr-storchak.github.io/english/#power-outage</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oleksandr-storchak.github.io/english/#position</loc>
